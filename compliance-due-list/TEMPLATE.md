@@ -30,13 +30,13 @@ Do not use it:
 
 The person supplies one, two or all three exports, taken from the platform as a spreadsheet, a report or pasted rows. A section whose export is not supplied prints "Not supplied." Dates are written YYYY-MM-DD and printed the same way. Row numbers count the header as row 1, so the first record is row 2. Extra columns are ignored. If an expected header is missing or spelled differently, stop, show the expected and the found headers, and ask which column is which. Never guess.
 
-1. **Policy export,** one row per policy. Default column headers: `Policy ID, Policy name, Owner, Status, Last reviewed, Next review due, Review frequency`.
+1. **Policy export,** one row per policy. Default column headers: `Policy ID`, `Policy name`, `Owner`, `Status`, `Last reviewed`, `Next review due`, `Review frequency`.
    - `Next review due` is the only date used to place a policy. `Review frequency` is printed when a policy has no `Next review due`, and never used to work one out.
-2. **Control test export,** one row per test. A control with several tests has several rows with the same `Control ID`; that is normal. Default column headers: `Test ID, Control ID, Control name, Test name, Owner, Test status, Last tested, Next test due, Evidence expected, Evidence status`.
+2. **Control test export,** one row per test. A control with several tests has several rows with the same `Control ID`; that is normal. Default column headers: `Test ID`, `Control ID`, `Control name`, `Test name`, `Owner`, `Test status`, `Last tested`, `Next test due`, `Evidence expected`, `Evidence status`.
    - `Evidence expected` is the evidence the platform names for the test, quoted as written. Blank means the platform expects none.
    - `Evidence status` is one of Attached, Missing, Expired, Not required, or blank.
    - A test result, if the export carries one, is an extra column and is ignored.
-3. **Attestation export,** one row per person per policy assignment. Default column headers: `Policy ID, Policy name, Person, Department, Assigned date, Due date, Status, Acknowledged date`.
+3. **Attestation export,** one row per person per policy assignment. Default column headers: `Policy ID`, `Policy name`, `Person`, `Department`, `Assigned date`, `Due date`, `Status`, `Acknowledged date`.
 4. **People list,** optional. Default column headers: `Person or role, Active`. `Active` is Yes or No. If no list is supplied, say "no people list supplied" and treat only a blank `Owner` as no current owner.
 5. **Settings.** Where one is missing, use the default and say so in the "Inputs checked" line, except the review date.
    - The review date. If missing, stop and ask.
@@ -203,14 +203,35 @@ all of that.
 
 The user will supply one or more of: a policy export, a control test
 export, an attestation export; an optional people list; and settings.
-Expected headers:
-- Policy export: Policy ID, Policy name, Owner, Status, Last reviewed,
-  Next review due, Review frequency.
-- Control test export: Test ID, Control ID, Control name, Test name,
-  Owner, Test status, Last tested, Next test due, Evidence expected,
-  Evidence status.
-- Attestation export: Policy ID, Policy name, Person, Department,
-  Assigned date, Due date, Status, Acknowledged date.
+Expected headers, one per line:
+- Policy export:
+  - Policy ID
+  - Policy name
+  - Owner
+  - Status
+  - Last reviewed
+  - Next review due
+  - Review frequency
+- Control test export:
+  - Test ID
+  - Control ID
+  - Control name
+  - Test name
+  - Owner
+  - Test status
+  - Last tested
+  - Next test due
+  - Evidence expected
+  - Evidence status
+- Attestation export:
+  - Policy ID
+  - Policy name
+  - Person
+  - Department
+  - Assigned date
+  - Due date
+  - Status
+  - Acknowledged date
 - People list: Person or role, Active.
 Extra columns are ignored. If an expected header is missing or
 different, stop, show expected and found, and ask. If no export or no

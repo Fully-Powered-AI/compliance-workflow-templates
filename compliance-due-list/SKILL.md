@@ -23,14 +23,35 @@ all of that.
 
 The user will supply one or more of: a policy export, a control test
 export, an attestation export; an optional people list; and settings.
-Expected headers:
-- Policy export: Policy ID, Policy name, Owner, Status, Last reviewed,
-  Next review due, Review frequency.
-- Control test export: Test ID, Control ID, Control name, Test name,
-  Owner, Test status, Last tested, Next test due, Evidence expected,
-  Evidence status.
-- Attestation export: Policy ID, Policy name, Person, Department,
-  Assigned date, Due date, Status, Acknowledged date.
+Expected headers, one per line:
+- Policy export:
+  - Policy ID
+  - Policy name
+  - Owner
+  - Status
+  - Last reviewed
+  - Next review due
+  - Review frequency
+- Control test export:
+  - Test ID
+  - Control ID
+  - Control name
+  - Test name
+  - Owner
+  - Test status
+  - Last tested
+  - Next test due
+  - Evidence expected
+  - Evidence status
+- Attestation export:
+  - Policy ID
+  - Policy name
+  - Person
+  - Department
+  - Assigned date
+  - Due date
+  - Status
+  - Acknowledged date
 - People list: Person or role, Active.
 Extra columns are ignored. If an expected header is missing or
 different, stop, show expected and found, and ask. If no export or no
