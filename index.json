@@ -12,6 +12,14 @@
       "directory": "https://fullypowered.ai/workflows/audit-finding-closure-evidence/"
     },
     {
+      "id": "compliance-due-list",
+      "name": "Compliance due list",
+      "version": "0.1.0",
+      "summary": "Each month the compliance lead gets one due list from the compliance platform's exports: policy reviews and control tests overdue or coming up, tests done without the expected evidence, and attestations not acknowledged on time, each with its owner. The lead decides.",
+      "path": "compliance-due-list/",
+      "directory": "https://fullypowered.ai/workflows/compliance-due-list/"
+    },
+    {
       "id": "director-conflict-declarations-register",
       "name": "Director conflict of interest declarations register",
       "version": "0.1.0",

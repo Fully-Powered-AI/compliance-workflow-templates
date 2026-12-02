@@ -1,0 +1,47 @@
+{
+  "id": "compliance-due-list",
+  "name": "Compliance due list",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Each month the compliance lead gets one due list from the compliance platform's exports: policy reviews and control tests overdue or coming up, tests done without the expected evidence, and attestations not acknowledged on time, each with its owner. The lead decides.",
+  "directory": "https://fullypowered.ai/workflows/compliance-due-list/",
+  "primary_function": "functions/compliance-risk-and-privacy",
+  "functions": [
+    "functions/compliance-risk-and-privacy",
+    "functions/people-and-hr"
+  ],
+  "industries": [
+    "industries/software-technology",
+    "industries/finance-and-investment",
+    "industries/healthcare"
+  ],
+  "situations": [
+    "situations/growth-and-scaling",
+    "situations/established-businesses"
+  ],
+  "related": [
+    "obligation-and-filing-calendar-review",
+    "regulatory-requirement-gap-worksheet",
+    "audit-finding-closure-evidence"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the monthly due-list review a compliance lead runs from the compliance platform's exports, and its own rules for prepared work: stated column headers with a stop when one does not match, every due date used as recorded, every row accounted for, every gap written as a question, and no record changed until a person decides."
+    }
+  ]
+}
